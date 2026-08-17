@@ -113,7 +113,7 @@
                             <div class="to-go-to-sidebar-in-mobile">
                                 <nav class="ul-header-nav">
                                     <div>
-                                        <a href="Default.aspx" role="button">Homes</a>
+                                        <a href="Default.aspx" role="button">Home</a>
                                     </div>
                                     <!-- <a href="about.aspx">About</a> -->
                                     <div class="has-sub-menu">

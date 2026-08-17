@@ -877,17 +877,17 @@ document.addEventListener("DOMContentLoaded", (event) => {
         spaceBetween: 10,
         slideToClickedSlide: true,
         loop: true,
-        autoplay: true,
-        speed: 1000,
+        autoplay: { delay: 5000, disableOnInteraction: false },
+        speed: 1500,
         centeredSlides: true
     });
 
     const bannerSlider = new Swiper(".ul-banner-2-slider", {
         slidesPerView: 1,
         loop: true,
-        autoplay: true,
+        autoplay: { delay: 5000, disableOnInteraction: false },
         spaceBetween: 0,
-        speed: 1000,
+        speed: 1500,
         navigation: {
             nextEl: ".ul-banner-2-slider-navigation .next",
             prevEl: ".ul-banner-2-slider-navigation .prev",
